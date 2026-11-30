@@ -67,33 +67,22 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .hero .lead{margin:0 auto 30px;font-size:17px}
 .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 /* escena de dispositivos */
-.scene{position:relative;max-width:980px;margin:clamp(48px,7vw,80px) auto 0;height:clamp(300px,42vw,440px)}
-.browser{position:absolute;left:0;top:8%;width:62%;height:84%;background:#f6f1e6;border-radius:14px;box-shadow:0 40px 70px -25px rgba(0,0,0,.6);overflow:hidden;color:var(--navy);text-align:left}
+.scene{position:relative;display:block;max-width:980px;margin:clamp(48px,7vw,80px) auto 0;height:clamp(300px,42vw,440px);color:inherit;text-decoration:none}
+.browser{position:absolute;left:0;top:8%;width:66%;background:#f6f1e6;border-radius:14px;box-shadow:0 40px 70px -25px rgba(0,0,0,.6);overflow:hidden;text-align:left}
 .bar{height:30px;background:#e8dfcd;display:flex;align-items:center;gap:6px;padding:0 12px}
 .bar i{width:9px;height:9px;border-radius:50%;background:#c9b892}
-.bar span{margin-left:10px;flex:1;height:14px;border-radius:7px;background:#f6f1e6;font-size:10px;line-height:14px;padding-left:8px;color:#8a8170;overflow:hidden;white-space:nowrap}
-.site{padding:6% 7%}
-.site b{display:block;font:600 clamp(18px,2.6vw,30px)/1.1 "Cormorant Garamond",serif;margin-bottom:8px}
-.site .ln{height:8px;border-radius:4px;background:#d9cfbb;margin:7px 0;width:80%}
-.site .ln.s{width:55%}
-.site .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14%}
-.site .row div{aspect-ratio:4/3;border-radius:8px;background:linear-gradient(160deg,#2a3456,#1a2039)}
-.phone{position:absolute;right:4%;top:0;width:clamp(150px,22vw,220px);aspect-ratio:9/19;background:#0e1222;border-radius:30px;padding:9px;box-shadow:0 40px 70px -20px rgba(0,0,0,.7),0 0 0 1px #3a4466}
-.screen{height:100%;border-radius:22px;background:radial-gradient(circle at 50% 0%,#2e3860,#1a2039 70%);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:6px}
-.screen small{font-size:9px;letter-spacing:.2em;color:var(--champ2)}
-.screen .nm{font:italic 500 clamp(20px,2.8vw,28px)/1.05 "Cormorant Garamond",serif}
-.screen .amp{font:400 clamp(26px,3.4vw,36px)/1 "Cormorant Garamond",serif;color:var(--champ2)}
-.screen .dt{font-size:10px;color:var(--soft);margin-top:6px}
-.screen .rs{margin-top:10px;font-size:9px;border:1px solid var(--champ2);border-radius:999px;padding:5px 12px}
-.app{position:absolute;right:30%;bottom:0;width:clamp(150px,20vw,210px);background:var(--navy2);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:left;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
-.app p{font-size:12px;color:var(--soft)}
-.app strong{display:block;font:600 26px/1.1 "Cormorant Garamond",serif;margin:2px 0 8px}
-.meter{height:6px;border-radius:3px;background:var(--navy3);overflow:hidden}
-.meter i{display:block;height:100%;width:78%;background:var(--champ)}
+.bar span{margin-left:10px;flex:1;height:16px;border-radius:8px;background:#f6f1e6;font-size:10px;line-height:16px;padding-left:8px;color:#8a8170;overflow:hidden;white-space:nowrap}
+.browser img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.phone{position:absolute;right:4%;top:0;width:clamp(140px,21vw,210px);aspect-ratio:9/19;background:#0e1222;border-radius:30px;padding:8px;box-shadow:0 40px 70px -20px rgba(0,0,0,.7),0 0 0 1px #3a4466}
+.mini{position:absolute;left:56%;bottom:0;width:clamp(100px,14vw,150px);aspect-ratio:9/19;background:#0e1222;border-radius:24px;padding:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 1px #3a4466;z-index:2}
+.phone img,.mini img{display:block;width:100%;height:100%;object-fit:cover;border-radius:22px}
+.mini img{border-radius:18px}
+.scene:hover .browser,.scene:hover .phone,.scene:hover .mini{transform:translateY(-4px)}
+.browser,.phone,.mini{transition:transform .3s}
 .sample{font-size:13px;color:var(--soft);margin-top:18px}
 /* servicios */
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:48px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .card{background:var(--navy2);border:1px solid var(--line);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:14px}
 .card svg{width:52px;height:52px;color:var(--champ)}
 .card p{color:var(--soft)}
@@ -102,6 +91,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .card li::before{content:"◇";color:var(--champ2);font-size:12px;line-height:24px}
 .card .btn{margin-top:auto;align-self:flex-start}
 /* invitaciones destacada */
+.incluye{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;font-size:15px}
+.incluye li{display:flex;gap:10px}
+.incluye li::before{content:"◇";color:var(--navy);font-size:12px;line-height:24px}
+@media(max-width:600px){.incluye{grid-template-columns:minmax(0,1fr)}}
 .feature{background:var(--champ);color:var(--navy)}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .feature .lead{color:#4a4f66}
@@ -230,7 +223,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--champ);outline-o
 footer{border-top:1px solid var(--line);padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:14px}
 footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}.head,.feature .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.links{display:none}.scene{height:360px}.browser{width:92%;height:62%;top:0}.phone{right:0;top:auto;bottom:0;width:150px}.app{display:none}.steps{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.ghostS{display:none}}
+@media(max-width:600px){.links{display:none}.scene{height:360px}.browser{width:94%;top:0}.phone{right:0;top:auto;bottom:0;width:130px}.mini{left:6%;width:92px}.steps{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.ghostS{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.letter{animation:none}}
 </style>
 </head>
@@ -264,32 +257,15 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
       <a class="btn ghost fb" href="#"><svg class="fbicon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.1V8H8v3.2h2.5V22H14V11.2h2.6L17 8z"/></svg>Síguenos en Facebook</a>
     </div>
 
-    <div class="scene" aria-hidden="true">
+    <a class="scene" href="#portafolio" aria-label="Ver mis trabajos">
       <div class="browser">
-        <div class="bar"><i></i><i></i><i></i><span>tunegocio.com</span></div>
-        <div class="site">
-          <b>Café La Esquina</b>
-          <div class="ln"></div><div class="ln s"></div>
-          <div class="row"><div></div><div></div><div></div></div>
-        </div>
+        <div class="bar"><i></i><i></i><i></i><span>Hacienda Los Magueyes · página web</span></div>
+        <img src="videos/hacienda-los-magueyes-recorrido.jpg" alt="" loading="eager">
       </div>
-      <div class="app">
-        <p>Pedidos de hoy</p>
-        <strong>24 entregas</strong>
-        <div class="meter"><i></i></div>
-      </div>
-      <div class="phone">
-        <div class="screen">
-          <small>NUESTRA BODA</small>
-          <span class="nm">Sofía</span>
-          <span class="amp">&amp;</span>
-          <span class="nm">Daniel</span>
-          <span class="dt">Sábado 14 de marzo</span>
-          <span class="rs">Confirmar asistencia</span>
-        </div>
-      </div>
-    </div>
-    <p class="sample">Diseños de muestra con nombres ficticios.</p>
+      <div class="mini"><img src="videos/menu-digital-celular.jpg" alt=""></div>
+      <div class="phone"><img src="videos/Evento-Navideno-Lagunilla-Rojo.jpg" alt=""></div>
+    </a>
+    <p class="sample">Trabajos reales: página de Hacienda Los Magueyes, menú digital con QR e invitación para evento navideño.</p>
   </div>
 </header>
 
@@ -314,13 +290,6 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
         <ul><li>Pedidos, citas y reservaciones</li><li>Paneles para administrar</li><li>Para Android, iPhone y web</li><li>Soporte después de entregar</li></ul>
         <a class="btn ghost wa" data-s="App" href="#contacto">Platiquemos tu idea</a>
       </article>
-      <article class="card">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="12" width="38" height="26" rx="3"/><path d="M5 14l19 13 19-13"/><circle cx="24" cy="27" r="4"/></svg>
-        <h3>Invitaciones digitales</h3>
-        <p>Invitaciones elegantes que se envían por WhatsApp y se abren en cualquier celular.</p>
-        <ul><li>Música, galería y cuenta regresiva</li><li>Ubicación con un toque</li><li>Confirmación de asistencia</li><li>Video para estados y reels</li></ul>
-        <a class="btn ghost wa" data-s="Invitación digital" href="#contacto">Diseñar mi invitación</a>
-      </article>
     </div>
   </div>
 </section>
@@ -330,6 +299,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
     <div>
       <h2>Invitaciones que <span class="serif">emocionan</span> antes del gran día</h2>
       <p class="lead" style="margin-top:18px">Tus invitados reciben un enlace, lo abren y viven la primera parte de tu celebración: los nombres, la fecha, la música, el lugar y un botón para confirmar. Sin imprimir, sin perder detalle.</p>
+      <ul class="incluye"><li>Música, galería y cuenta regresiva</li><li>Ubicación con un toque</li><li>Confirmación de asistencia</li><li>Video para estados y reels</li></ul>
       <div class="events"><span>Bodas</span><span>XV años</span><span>Bautizos</span><span>Primera comunión</span><span>Cumpleaños</span><span>Baby shower</span><span>Graduaciones</span><span>Cenas de fin de año</span><span>Posadas</span></div>
       <a class="btn solid wa" data-s="Invitación digital" href="#contacto">Cotizar mi invitación</a> <a class="btn ghost" href="invitaciones.html" style="margin-left:8px;border-color:var(--navy);color:var(--navy)">Ver plantillas</a>
     </div>
@@ -394,18 +364,6 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
     <div class="vermas"><a class="btn solid" href="apps.html">Ver todas las apps (3) →</a></div>
   </div>
 </section>
-
-<section class="band fbband" id="facebook">
-  <div class="wrap">
-    <div class="fbbig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.1V8H8v3.2h2.5V22H14V11.2h2.6L17 8z"/></svg></div>
-    <div>
-      <h2>Mira más diseños <span class="serif">en Facebook</span></h2>
-      <p>Ahí publico mis invitaciones más recientes, reels y promociones. Sígueme para no perderte nada y escríbeme por Messenger cuando quieras.</p>
-    </div>
-    <a class="fbbtn fb" href="#"><svg class="fbicon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.1V8H8v3.2h2.5V22H14V11.2h2.6L17 8z"/></svg>Visitar mi página</a>
-  </div>
-</section>
-
 <section class="band" id="proceso">
   <div class="wrap">
     <div class="head">
