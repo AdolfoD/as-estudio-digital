@@ -107,7 +107,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .seal{position:absolute;left:50%;top:58%;width:64px;height:64px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#efe3c9,#bba673);display:grid;place-items:center;font:600 24px "Cormorant Garamond",serif;color:var(--navy);box-shadow:0 6px 14px rgba(0,0,0,.35)}
 @keyframes rise{from{transform:translateY(30%)}to{transform:none}}
 /* portafolio */
-.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
 .reel{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
 .device{position:relative;width:100%;max-width:280px;aspect-ratio:9/19;background:#0e1222;border-radius:36px;padding:10px;box-shadow:0 40px 70px -25px rgba(0,0,0,.7),0 0 0 1px #3a4466}
 .device video{width:100%;height:100%;object-fit:cover;border-radius:27px;display:block;background:#0e1222}
@@ -276,7 +276,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
     <div>
       <h2>Invitaciones que <span class="serif">emocionan</span> antes del gran día</h2>
       <p class="lead" style="margin-top:18px">Tus invitados reciben un enlace, lo abren y viven la primera parte de tu celebración: los nombres, la fecha, la música, el lugar y un botón para confirmar. Sin imprimir, sin perder detalle.</p>
-      <div class="events"><span>Bodas</span><span>XV años</span><span>Bautizos</span><span>Primera comunión</span><span>Cumpleaños</span><span>Baby shower</span><span>Graduaciones</span></div>
+      <div class="events"><span>Bodas</span><span>XV años</span><span>Bautizos</span><span>Primera comunión</span><span>Cumpleaños</span><span>Baby shower</span><span>Graduaciones</span><span>Cenas de fin de año</span></div>
       <a class="btn solid wa" data-s="Invitación digital" href="#contacto">Cotizar mi invitación</a>
     </div>
     <div class="envelope" aria-hidden="true">
@@ -317,6 +317,14 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
         </div>
         <h3>Bautizo · <span class="serif">Azul</span></h3>
         <p>Tonos azul y marfil, paloma y ramas de olivo en un diseño tierno y limpio.</p>
+      </figure>
+      <figure class="reel" style="margin:0">
+        <div class="device">
+          <video src="videos/Cena-Fin-de-Ano-Reel.mp4" poster="videos/Cena-Fin-de-Ano-Reel.jpg" muted loop playsinline preload="metadata" aria-label="Invitación digital de cena de fin de año"></video>
+          <button class="snd" type="button" aria-label="Activar sonido"></button>
+        </div>
+        <h3>Fin de año · <span class="serif">Empresas</span></h3>
+        <p>Verde y dorado con sobre animado, mensaje de la dirección, cuenta regresiva, ubicación y programa.</p>
       </figure>
     </div>
 
