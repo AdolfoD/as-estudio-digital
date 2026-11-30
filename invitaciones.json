@@ -66,7 +66,7 @@
     "estilo": "Navideño",
     "descripcion": "Rojo y verde: hace el sorteo, revela a quién le regalas, lista de deseos, reglas y lugar.",
     "categorias": [
-      "Navidad"
+      "Navidad y posadas"
     ]
   },
   {
@@ -76,8 +76,7 @@
     "estilo": "Papel picado",
     "descripcion": "Piñata interactiva, papel picado, cuenta regresiva, intercambio de regalos y confirmación de asistencia.",
     "categorias": [
-      "Posadas",
-      "Navidad"
+      "Navidad y posadas"
     ]
   },
   {
@@ -87,7 +86,7 @@
     "estilo": "Rojo",
     "descripcion": "Rojo con esferas y corona: fotos del lugar, fecha, desfile y encendido de la torre.",
     "categorias": [
-      "Navidad",
+      "Navidad y posadas",
       "Eventos"
     ],
     "real": true
