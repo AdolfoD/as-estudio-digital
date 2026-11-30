@@ -4,8 +4,9 @@ window.ASInv = (() => {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const cargar = () => fetch('invitaciones.json', { cache: 'no-cache' }).then((r) => r.json());
   const tarjeta = (inv, boton) => `
-      <figure class="reel" style="margin:0" data-cat="${esc((inv.categorias || []).join('|'))}">
+      <figure class="reel${inv.real ? ' es-real' : ''}" style="margin:0" data-cat="${esc((inv.categorias || []).join('|'))}">
         <div class="device">
+          ${inv.real ? '<span class="real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Trabajo real</span>' : ''}
           <video src="${esc(inv.video)}" poster="${esc(inv.poster)}" muted loop playsinline preload="metadata" aria-label="Invitación digital: ${esc(inv.titulo)} ${esc(inv.estilo)}"></video>
           <button class="snd" type="button" aria-label="Activar sonido"></button>
         </div>
