@@ -6,6 +6,17 @@
 <title>AS Estudio Digital</title>
 <meta name="description" content="AS Estudio Digital · Páginas web, apps e invitaciones digitales en Apan, Hidalgo. Detalles digitales que se recuerdan.">
 <link rel="icon" href="AS-circular-transparente.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="AS Estudio Digital">
+<meta property="og:title" content="AS Estudio Digital · Páginas web, apps e invitaciones digitales">
+<meta property="og:description" content="Invitaciones digitales desde $300, páginas web y apps a la medida. Apan, Hidalgo. Cotiza por WhatsApp: 246 187 7400.">
+<meta property="og:image" content="og-imagen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2039">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
@@ -157,6 +168,41 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .contact .fbbtn{margin-top:26px}
 @media(max-width:900px){.fbband .wrap{grid-template-columns:minmax(0,1fr);justify-items:start}}
 @media(max-width:600px){.navfb span{display:none}.navfb{padding:8px 12px}}
+
+/* botón flotante de WhatsApp */
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:#25d366;color:#0b2e17;font:700 15px Montserrat,sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.6),0 0 0 4px rgba(37,211,102,.18)}
+.wafloat svg{width:26px;height:26px}
+.wafloat:hover{filter:brightness(1.05)}
+@media(max-width:600px){.wafloat{padding:0;width:58px;justify-content:center}.wafloat span{display:none}}
+/* precios */
+.precios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.precio{background:var(--navy2);border:1px solid var(--line);border-radius:20px;padding:30px 26px;display:flex;flex-direction:column;gap:12px}
+.precio.dest{background:var(--champ);color:var(--navy);border-color:var(--champ)}
+.precio .pt{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600}
+.precio .pm{font-family:"Cormorant Garamond",serif;font-size:46px;font-weight:600;line-height:1;white-space:nowrap}
+.precio .pm small{font-family:Montserrat,sans-serif;font-size:14px;font-weight:600;margin-left:6px;opacity:.75}
+.precio p{color:var(--soft);font-size:15px}
+.precio.dest p{color:#4a4f66}
+.precio ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:8px;font-size:15px}
+.precio li{display:flex;gap:10px}.precio li::before{content:"◇";color:var(--champ2)}.precio.dest li::before{color:#9a7b3c}
+.precio .btn{margin-top:auto;align-self:flex-start}
+.precio.dest .btn.solid{background:var(--navy);color:var(--champ);border-color:var(--navy)}
+.nota{margin-top:22px;color:var(--soft);font-size:14px;text-align:center}
+/* preguntas */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--navy2);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:"Cormorant Garamond",serif;font-size:23px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Montserrat,sans-serif;font-size:22px;color:var(--champ2);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--soft);padding:0 0 20px;max-width:70ch}
+/* quién soy */
+.yo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;max-width:1000px;margin:0 auto}
+.yo img{width:clamp(140px,18vw,200px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px var(--line),0 30px 60px -25px rgba(0,0,0,.7)}
+.yo p{color:var(--soft);margin-top:14px;max-width:62ch}
+.yo .clientes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.yo .clientes span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px}
+@media(max-width:900px){.precios{grid-template-columns:minmax(0,1fr)}.yo{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.yo .clientes{justify-content:center}}
 /* proceso */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
 .step{padding:28px 24px 8px 0;position:relative}
@@ -194,6 +240,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
       <a href="#servicios">Servicios</a>
       <a href="#invitaciones">Invitaciones</a>
       <a href="#portafolio">Portafolio</a>
+      <a href="#precios">Precios</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#contacto">Contacto</a>
     </div>
@@ -424,6 +471,66 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
   </div>
 </section>
 
+<section class="band" id="precios" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <h2>Precios <span class="serif">claros</span></h2>
+      <p class="lead">El precio final depende del diseño y de las secciones que lleve tu proyecto. Pregúntame sin compromiso.</p>
+    </div>
+    <div class="precios">
+      <article class="precio dest">
+        <span class="pt">Invitaciones digitales</span>
+        <span class="pm">$300 a $1,000<small>MXN</small></span>
+        <p>Según el diseño y las secciones que elijas.</p>
+        <ul><li>Entrega estimada de 1 a 5 días hábiles</li><li>Con tus nombres, fotos, fecha, música y colores</li><li>Se comparte con un enlace por WhatsApp</li></ul>
+        <a class="btn solid wa" data-s="Invitación digital" href="#contacto">Cotizar mi invitación</a>
+      </article>
+      <article class="precio">
+        <span class="pt">Páginas web</span>
+        <span class="pm" style="font-size:36px">A tu medida</span>
+        <p>Cotización según el tipo de página: informativa, catálogo, menú QR, punto de venta y más.</p>
+        <ul><li>Diseño adaptado a celular</li><li>Botón directo a WhatsApp</li><li>Publicación en internet</li></ul>
+        <a class="btn ghost wa" data-s="Página web" href="#contacto">Cotizar mi página</a>
+      </article>
+      <article class="precio">
+        <span class="pt">Apps</span>
+        <span class="pm" style="font-size:36px">A tu medida</span>
+        <p>Cotización según lo que necesite tu negocio: pedidos, citas, control o inventario.</p>
+        <ul><li>Para Android, iPhone o computadora</li><li>Hecha para tu forma de trabajar</li><li>Te acompaño después de entregar</li></ul>
+        <a class="btn ghost wa" data-s="App" href="#contacto">Platiquemos tu idea</a>
+      </article>
+    </div>
+    <p class="nota">Los tiempos de entrega son estimados y empiezan cuando me compartes tus datos y fotos.</p>
+  </div>
+</section>
+
+<section class="band" id="preguntas">
+  <div class="wrap">
+    <div class="head" style="grid-template-columns:minmax(0,1fr);text-align:center;justify-items:center">
+      <h2>Preguntas <span class="serif">frecuentes</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>¿Cuánto cuesta una invitación digital?</summary><p>Desde $300 hasta $1,000 MXN. El precio depende del diseño y de las secciones que lleve, como música, galería de fotos, cuenta regresiva, ubicación o confirmación de asistencia.</p></details>
+      <details><summary>¿En cuánto tiempo me la entregas?</summary><p>El tiempo estimado es de 1 a 5 días hábiles. Empieza a contar cuando me compartes los datos del evento y tus fotos.</p></details>
+      <details><summary>¿Cómo la reciben mis invitados?</summary><p>Te entrego un enlace que puedes mandar por WhatsApp o publicar en tus redes. Se abre en cualquier celular, sin instalar nada.</p></details>
+      <details><summary>¿Puedo poner mis fotos y mi música?</summary><p>Sí. Cada invitación se personaliza con tus nombres, fotos, fecha, música y colores.</p></details>
+      <details><summary>¿Mis invitados pueden confirmar asistencia?</summary><p>Sí. La invitación puede llevar un botón para que tus invitados confirmen directo por WhatsApp.</p></details>
+      <details><summary>¿Cuánto cuesta una página web o una app?</summary><p>Depende de lo que necesites. Escríbeme por WhatsApp, cuéntame tu idea y te hago una cotización sin compromiso.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="nosotros" style="background:var(--navy2);border-top:1px solid var(--line)">
+  <div class="wrap yo">
+    <img src="AS-circular-transparente.png" alt="Monograma AS Estudio Digital">
+    <div>
+      <h2>Quién está <span class="serif">detrás</span></h2>
+      <p>Soy Adolfo De Sixto Quintos, ingeniero en sistemas de Apan, Hidalgo. En AS Estudio Digital diseño y desarrollo páginas web, apps e invitaciones digitales con un acabado elegante y personal, y te acompaño en cada paso por WhatsApp.</p>
+      <div class="clientes"><span>WILLDEX · Aire acondicionado</span><span>Presidencia de Lagunilla · Evento navideño</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="band contact" id="contacto">
   <div class="wrap">
     <div>
@@ -452,6 +559,8 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
   </div>
 </section>
 
+<a class="wafloat" id="waFloat" href="#contacto" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .8c-.2 1-1 1.9-2.2 1.8C11 15.1 8.9 13 8.6 9.7 8.5 8.5 9.4 7.7 10.4 7.5l.8 2z"/></svg><span>WhatsApp</span></a>
+
 <footer>
   <span class="serif">AS Estudio Digital</span>
   Páginas web · Apps · Invitaciones digitales · Apan, Hidalgo<br>
@@ -477,6 +586,9 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
     a.href = link(hello + (art[a.dataset.s] || 'un proyecto') + '.');
     a.target = '_blank'; a.rel = 'noopener';
   }
+
+  const wf = document.getElementById('waFloat');
+  wf.href = link('Hola, AS Estudio Digital. Me gustaría pedir informes.'); wf.target = '_blank'; wf.rel = 'noopener';
 
   const f = document.getElementById('f'), ok = document.getElementById('ok');
   const sel = document.getElementById('servicio');

@@ -6,6 +6,17 @@
 <title>Plantillas de invitaciones · AS Estudio Digital</title>
 <meta name="description" content="Plantillas de invitaciones digitales de AS Estudio Digital: bodas, XV años, bautizos, Navidad, empresas y más. Apan, Hidalgo.">
 <link rel="icon" href="AS-circular-transparente.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="AS Estudio Digital">
+<meta property="og:title" content="Plantillas de invitaciones digitales · AS Estudio Digital">
+<meta property="og:description" content="Bodas, XV años, bautizos, posadas y más. Desde $300 MXN, entrega en 1 a 5 días hábiles. AS Estudio Digital, Apan, Hidalgo.">
+<meta property="og:image" content="og-imagen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2039">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
@@ -184,6 +195,14 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
 @media(max-width:600px){.links{display:none}.scene{height:360px}.browser{width:92%;height:62%;top:0}.phone{right:0;top:auto;bottom:0;width:150px}.app{display:none}.steps{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.ghostS{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.letter{animation:none}}
 
+
+/* botón flotante de WhatsApp */
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:#25d366;color:#0b2e17;font:700 15px Montserrat,sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.6),0 0 0 4px rgba(37,211,102,.18)}
+.wafloat svg{width:26px;height:26px}
+.wafloat:hover{filter:brightness(1.05)}
+@media(max-width:600px){.wafloat{padding:0;width:58px;justify-content:center}.wafloat span{display:none}}
+.precioinv{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:22px;padding:12px 22px;border:1px solid var(--line);border-radius:999px;font-size:15px}
+.precioinv b{color:var(--champ)}
 .cat-head{text-align:center;padding-bottom:0}
 .cat-head .lead{margin:16px auto 0}
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--soft);text-decoration:none;font-size:14px;margin-bottom:22px;min-height:44px}
@@ -213,6 +232,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
       <a href="index.html#servicios">Servicios</a>
       <a href="index.html#invitaciones">Invitaciones</a>
       <a href="index.html#portafolio">Portafolio</a>
+      <a href="index.html#precios">Precios</a>
       <a href="index.html#proceso">Cómo trabajo</a>
       <a href="index.html#contacto">Contacto</a>
     </div>
@@ -226,6 +246,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
     <a class="back" href="index.html#portafolio">← Volver al inicio</a>
     <h2>Plantillas de <span class="serif">invitaciones digitales</span></h2>
     <p class="lead">Mira cada diseño en movimiento. Todas se personalizan con tus nombres, fotos, fecha, música y colores. Toca el ícono de bocina para escuchar.</p>
+    <div class="precioinv"><span>Desde <b>$300</b> hasta <b>$1,000 MXN</b></span><span>Entrega estimada de <b>1 a 5 días hábiles</b></span></div>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tipo de evento"></div>
     <p class="cuenta" id="cuenta" role="status"></p>
   </div>
@@ -244,6 +265,8 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
 </section>
 </main>
 
+<a class="wafloat" id="waFloat" href="#contacto" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .8c-.2 1-1 1.9-2.2 1.8C11 15.1 8.9 13 8.6 9.7 8.5 8.5 9.4 7.7 10.4 7.5l.8 2z"/></svg><span>WhatsApp</span></a>
+
 <footer>
   <span class="serif">AS Estudio Digital</span>
   Páginas web · Apps · Invitaciones digitales · Apan, Hidalgo<br>
@@ -257,6 +280,8 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
   const link = (t) => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
   const FACEBOOK = 'https://www.facebook.com/share/1GEriJMW9g/';
   for (const a of document.querySelectorAll('a.fb')) { a.href = FACEBOOK; a.target = '_blank'; a.rel = 'noopener'; }
+  const wf = document.getElementById('waFloat');
+  wf.href = link('Hola, AS Estudio Digital. Me gustaría pedir informes de una invitación digital.'); wf.target = '_blank'; wf.rel = 'noopener';
   const wg = document.getElementById('waGeneral');
   wg.href = link('Hola, AS Estudio Digital. Me interesa cotizar una invitación digital.'); wg.target = '_blank'; wg.rel = 'noopener';
   document.getElementById('y').textContent = new Date().getFullYear();
