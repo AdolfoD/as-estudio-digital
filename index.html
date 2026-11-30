@@ -132,6 +132,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .reel p{color:var(--soft);font-size:15px;max-width:30ch}
 @media(max-width:900px){.reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(240px,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.reel{scroll-snap-align:center}}
 /* app destacada */
+.subport{margin-top:clamp(64px,9vw,110px);padding-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);text-align:center}
+.subport h3{font-size:clamp(30px,3.6vw,44px)}
+.appshow.first{margin-top:clamp(28px,4vw,48px)}
 .appshow{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
 .laptop{position:relative}
 .laptop .scr{background:#0e1222;border-radius:16px 16px 6px 6px;padding:10px;box-shadow:0 0 0 1px #3a4466}
@@ -342,51 +345,13 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
   <div class="wrap">
     <div class="head">
       <h2>Algunos de mis <span class="serif">diseños</span></h2>
-      <p class="lead">Invitaciones diseñadas desde cero con los colores, la música y el estilo de cada evento, y apps hechas a la medida. Toca el ícono de bocina para escuchar.</p>
+      <p class="lead">Invitaciones diseñadas desde cero con los colores, la música y el estilo de cada evento, páginas web y apps hechas a la medida. Toca el ícono de bocina para escuchar.</p>
     </div>
     <div class="reels" id="reels"></div>
     <div class="vermas"><a class="btn solid" href="invitaciones.html">Ver todas las invitaciones <span id="ninv"></span> →</a></div>
 
-    <div class="appshow">
-      <div class="tablet">
-          <video src="videos/mandaditos-celular.mp4" poster="videos/mandaditos-celular.jpg" muted loop playsinline preload="metadata" aria-label="Demostración de la app Mandaditos"></video>
-          <button class="snd" type="button" aria-label="Activar sonido"></button>
-      </div>
-      <div>
-        <span class="tag">App en desarrollo</span>
-        <h3>Mandaditos · <span class="serif">app de mandados</span></h3>
-        <p>Una app para pedir lo que necesites y recibirlo en tu puerta, con tres experiencias en una sola plataforma para Android y iPhone.</p>
-        <ul class="roles">
-          <li><b>Cliente</b><span>Pide lo que necesita y sigue su pedido en tiempo real.</span></li>
-          <li><b>Repartidor</b><span>Recibe la alerta al instante y acepta con un solo toque.</span></li>
-          <li><b>Dueño</b><span>Ve ventas, su equipo en el mapa, tiempos de entrega y horas pico.</span></li>
-        </ul>
-        <a class="btn solid wa" data-s="App" href="#contacto">Quiero una app así</a>
-      </div>
-    </div>
-
-    <div class="appshow rev">
-      <div class="laptop">
-        <div class="scr" style="position:relative">
-          <video src="videos/willdex-demo.mp4" poster="videos/willdex-demo.jpg" muted loop playsinline preload="metadata" aria-label="Recorrido por la página web de WILLDEX"></video>
-          <button class="snd" type="button" aria-label="Activar sonido"></button>
-        </div>
-        <div class="base"></div>
-      </div>
-      <div>
-        <span class="tag">Página web</span>
-        <h3>WILLDEX · <span class="serif">aire acondicionado</span></h3>
-        <p>Sitio para una empresa de climatización de Tlaxco, Tlaxcala, que trabaja en naves industriales, centros comerciales y plantas en toda la República.</p>
-        <ul class="roles">
-          <li><b>Portada con video</b><span>Video aéreo de sus obras, cifras de experiencia y botón a WhatsApp.</span></li>
-          <li><b>Galería y proyectos</b><span>Fotos con filtros por categoría y tabla de sus obras de gran escala.</span></li>
-          <li><b>Panel de edición</b><span>El cliente agrega obras, fotos y datos de contacto sin tocar código.</span></li>
-        </ul>
-        <a class="btn solid wa" data-s="Página web" href="#contacto">Quiero una página así</a>
-      </div>
-    </div>
-
-    <div class="appshow">
+    <div class="subport"><h3>Páginas web <span class="serif">y sistemas</span></h3></div>
+    <div class="appshow first">
       <div class="laptop">
         <div class="scr" style="position:relative">
           <video src="videos/punto-de-venta-demo.mp4" poster="videos/punto-de-venta-demo.jpg" muted loop playsinline preload="metadata" aria-label="Demostración del Punto de Venta para abarrotes"></video>
@@ -406,60 +371,27 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
         <a class="btn solid wa" data-s="App" href="#contacto">Quiero un sistema así</a>
       </div>
     </div>
+    <div class="vermas"><a class="btn solid" href="paginas-web.html">Ver todas las páginas web (3) →</a></div>
 
-    <div class="appshow rev">
+    <div class="subport"><h3>Apps <span class="serif">para celular</span></h3></div>
+    <div class="appshow rev first">
       <div class="tablet">
-          <video src="videos/recordatorios-celular.mp4" poster="videos/recordatorios-celular.jpg" muted loop playsinline preload="metadata" aria-label="Demostración de la app Recordatorios"></video>
+          <video src="videos/mandaditos-celular.mp4" poster="videos/mandaditos-celular.jpg" muted loop playsinline preload="metadata" aria-label="Demostración de la app Mandaditos"></video>
           <button class="snd" type="button" aria-label="Activar sonido"></button>
       </div>
       <div>
-        <span class="tag">App para iPhone</span>
-        <h3>Recordatorios · <span class="serif">escolares</span></h3>
-        <p>Una app para estudiantes que junta su horario, sus tareas y sus avisos en un solo lugar.</p>
+        <span class="tag">App en desarrollo</span>
+        <h3>Mandaditos · <span class="serif">app de mandados</span></h3>
+        <p>Una app para pedir lo que necesites y recibirlo en tu puerta, con tres experiencias en una sola plataforma para Android y iPhone.</p>
         <ul class="roles">
-          <li><b>Horario con una foto</b><span>Lee materias, maestros, aulas y horas desde la foto del horario.</span></li>
-          <li><b>Tareas con prioridad</b><span>Fecha de entrega, prioridad y recordatorio a la hora que elijas.</span></li>
-          <li><b>Avisos de clase</b><span>Notificación con la materia, el aula y el maestro antes de cada clase.</span></li>
+          <li><b>Cliente</b><span>Pide lo que necesita y sigue su pedido en tiempo real.</span></li>
+          <li><b>Repartidor</b><span>Recibe la alerta al instante y acepta con un solo toque.</span></li>
+          <li><b>Dueño</b><span>Ve ventas, su equipo en el mapa, tiempos de entrega y horas pico.</span></li>
         </ul>
         <a class="btn solid wa" data-s="App" href="#contacto">Quiero una app así</a>
       </div>
     </div>
-
-    <div class="appshow">
-      <div class="tablet">
-          <video src="videos/borregas-celular.mp4" poster="videos/borregas-celular.jpg" muted loop playsinline preload="metadata" aria-label="Demostración de la app Borregas"></video>
-          <button class="snd" type="button" aria-label="Activar sonido"></button>
-      </div>
-      <div>
-        <span class="tag">App para iPhone</span>
-        <h3>Borregas · <span class="serif">control de rebaño</span></h3>
-        <p>Una app para llevar el control de un rebaño de borregas desde el celular, sin libretas.</p>
-        <ul class="roles">
-          <li><b>Rebaño y fichas</b><span>Cada animal con su arete, foto, edad, peso, estado, partos y crías.</span></li>
-          <li><b>Vacunas y partos</b><span>Calendario de dosis, periodo de retiro y fecha probable de parto con avisos.</span></li>
-          <li><b>Respaldo y Excel</b><span>Copia de seguridad por WhatsApp o correo y exportación a Excel.</span></li>
-        </ul>
-        <a class="btn solid wa" data-s="App" href="#contacto">Quiero una app así</a>
-      </div>
-    </div>
-
-    <div class="appshow rev">
-      <div class="tablet">
-          <video src="videos/menu-digital-celular.mp4" poster="videos/menu-digital-celular.jpg" muted loop playsinline preload="metadata" aria-label="Demostración del menú digital con código QR"></video>
-          <button class="snd" type="button" aria-label="Activar sonido"></button>
-      </div>
-      <div>
-        <span class="tag">Página web · Restaurantes</span>
-        <h3>Menú digital · <span class="serif">con código QR</span></h3>
-        <p>La carta de tu negocio en el celular de tus clientes: escanean el QR de la mesa, eligen y te mandan su pedido por WhatsApp.</p>
-        <ul class="roles">
-          <li><b>Menú con fotos</b><span>Categorías, precios, tamaños, buscador y etiquetas como popular, picante o agotado.</span></li>
-          <li><b>Pedido por WhatsApp</b><span>Llega con número de mesa, productos, total y forma de pago; también para llevar o a domicilio.</span></li>
-          <li><b>QR por mesa</b><span>Tarjetas listas para imprimir con tus colores, una para cada mesa.</span></li>
-        </ul>
-        <a class="btn solid wa" data-s="Página web" href="#contacto">Quiero un menú así</a>
-      </div>
-    </div>
+    <div class="vermas"><a class="btn solid" href="apps.html">Ver todas las apps (3) →</a></div>
   </div>
 </section>
 
