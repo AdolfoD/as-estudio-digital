@@ -1,5 +1,25 @@
 [
   {
+    "video": "videos/Bautizo-Bloques-Reel.mp4",
+    "poster": "videos/Bautizo-Bloques-Reel.jpg",
+    "titulo": "Bautizo",
+    "estilo": "Bloques",
+    "descripcion": "Azul cielo con bloques de letras, burbujas, foto tipo polaroid, cuenta regresiva y programa.",
+    "categorias": [
+      "Bautizos"
+    ]
+  },
+  {
+    "video": "videos/Bautizo-Paloma-Reel.mp4",
+    "poster": "videos/Bautizo-Paloma-Reel.jpg",
+    "titulo": "Bautizo",
+    "estilo": "Paloma",
+    "descripcion": "Crema y verde salvia con paloma entre nubes, foto en arco, programa y confirmación.",
+    "categorias": [
+      "Bautizos"
+    ]
+  },
+  {
     "video": "videos/XV-Vaquero-Reel.mp4",
     "poster": "videos/XV-Vaquero-Reel.jpg",
     "titulo": "XV años",
