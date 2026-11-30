@@ -1,5 +1,25 @@
 [
   {
+    "video": "videos/XV-Vaquero-Reel.mp4",
+    "poster": "videos/XV-Vaquero-Reel.jpg",
+    "titulo": "XV años",
+    "estilo": "Vaquero",
+    "descripcion": "Madera y crema con sombrero, estrella de sheriff, cartel de “Se busca”, programa y regalos.",
+    "categorias": [
+      "XV años"
+    ]
+  },
+  {
+    "video": "videos/XV-Paris-Reel.mp4",
+    "poster": "videos/XV-Paris-Reel.jpg",
+    "titulo": "XV años",
+    "estilo": "París",
+    "descripcion": "Rosa con Torre Eiffel y pase de abordar, itinerario de vuelo, programa y confirmación.",
+    "categorias": [
+      "XV años"
+    ]
+  },
+  {
     "video": "videos/Boda-Gala-Negro-Dorado-Reel.mp4",
     "poster": "videos/Boda-Gala-Negro-Dorado-Reel.jpg",
     "titulo": "Boda",
