@@ -1,5 +1,25 @@
 [
   {
+    "video": "videos/Boda-Gala-Negro-Dorado-Reel.mp4",
+    "poster": "videos/Boda-Gala-Negro-Dorado-Reel.jpg",
+    "titulo": "Boda",
+    "estilo": "Gala",
+    "descripcion": "Negro y dorado: foto en arco, padres y padrinos, código de vestimenta, programa y regalos.",
+    "categorias": [
+      "Bodas"
+    ]
+  },
+  {
+    "video": "videos/Boda-Rustica-Reel.mp4",
+    "poster": "videos/Boda-Rustica-Reel.jpg",
+    "titulo": "Boda",
+    "estilo": "Rústica",
+    "descripcion": "Sobre de papel kraft, tonos crema y verde olivo, itinerario, regalos y confirmación para hacienda.",
+    "categorias": [
+      "Bodas"
+    ]
+  },
+  {
     "video": "videos/Intercambio-Navideno-Reel.mp4",
     "poster": "videos/Intercambio-Navideno-Reel.jpg",
     "titulo": "Intercambio",
