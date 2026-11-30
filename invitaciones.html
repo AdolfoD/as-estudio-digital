@@ -280,7 +280,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
   ASInv.cargar().then((datos) => {
     lista = datos;
     for (const i of lista) for (const c of (i.categorias || [])) if (!cats.includes(c)) cats.push(c);
-    const ORDEN = ['Bodas', 'XV años', 'Bautizos', 'Primera comunión', 'Cumpleaños', 'Baby shower', 'Graduaciones', 'Navidad', 'Posadas', 'Fin de año', 'Empresas'];
+    const ORDEN = ['Bodas', 'XV años', 'Bautizos', 'Primera comunión', 'Cumpleaños', 'Baby shower', 'Graduaciones', 'Navidad', 'Posadas', 'Fin de año', 'Empresas', 'Eventos'];
     const pos = (c) => { const k = ORDEN.indexOf(c); return k < 0 ? 99 : k; };
     cats.sort((x, y) => pos(x) - pos(y));
     const num = (c) => lista.filter((i) => (i.categorias || []).includes(c)).length;

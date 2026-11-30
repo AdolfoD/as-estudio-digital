@@ -5,7 +5,31 @@
     "titulo": "Intercambio",
     "estilo": "Navideño",
     "descripcion": "Rojo y verde: hace el sorteo, revela a quién le regalas, lista de deseos, reglas y lugar.",
-    "categorias": ["Navidad"]
+    "categorias": [
+      "Navidad"
+    ]
+  },
+  {
+    "video": "videos/Posada-Reel.mp4",
+    "poster": "videos/Posada-Reel.jpg",
+    "titulo": "Posada",
+    "estilo": "Papel picado",
+    "descripcion": "Piñata interactiva, papel picado, cuenta regresiva, intercambio de regalos y confirmación de asistencia.",
+    "categorias": [
+      "Posadas",
+      "Navidad"
+    ]
+  },
+  {
+    "video": "videos/Evento-Navideno-Lagunilla-Rojo.mp4",
+    "poster": "videos/Evento-Navideno-Lagunilla-Rojo.jpg",
+    "titulo": "Evento navideño",
+    "estilo": "Rojo",
+    "descripcion": "Rojo con esferas y corona: fotos del lugar, fecha, desfile y encendido de la torre.",
+    "categorias": [
+      "Navidad",
+      "Eventos"
+    ]
   },
   {
     "video": "videos/Cena-Fin-de-Ano-Reel.mp4",
@@ -13,7 +37,10 @@
     "titulo": "Fin de año",
     "estilo": "Empresas",
     "descripcion": "Verde y dorado con sobre animado, mensaje de la dirección, cuenta regresiva, ubicación y programa.",
-    "categorias": ["Empresas", "Fin de año"]
+    "categorias": [
+      "Empresas",
+      "Fin de año"
+    ]
   },
   {
     "video": "videos/Bautizo-Azul.mp4",
@@ -21,7 +48,9 @@
     "titulo": "Bautizo",
     "estilo": "Azul",
     "descripcion": "Tonos azul y marfil, paloma y ramas de olivo en un diseño tierno y limpio.",
-    "categorias": ["Bautizos"]
+    "categorias": [
+      "Bautizos"
+    ]
   },
   {
     "video": "videos/XV-Mariposas-Reel.mp4",
@@ -29,7 +58,9 @@
     "titulo": "XV años",
     "estilo": "Mariposas",
     "descripcion": "Flores rosadas, mariposas doradas animadas y marco ovalado para la foto.",
-    "categorias": ["XV años"]
+    "categorias": [
+      "XV años"
+    ]
   },
   {
     "video": "videos/Boda-Vino-Reel.mp4",
@@ -37,6 +68,8 @@
     "titulo": "Boda",
     "estilo": "Vino",
     "descripcion": "Fotografía en blanco y negro con tipografía caligráfica y detalles dorados.",
-    "categorias": ["Bodas"]
+    "categorias": [
+      "Bodas"
+    ]
   }
 ]
