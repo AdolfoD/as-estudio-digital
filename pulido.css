@@ -1,0 +1,58 @@
+/* ============================================================
+   Pulido de interfaz · AS Estudio Digital
+   Movimiento, respuesta táctil y tipografía. Para quitarlo,
+   basta con borrar este archivo y su <link> en cada página.
+   ============================================================ */
+:root{
+  --ease-out:cubic-bezier(.23,1,.32,1);      /* entradas: arranca rápido, frena suave */
+  --ease-in-out:cubic-bezier(.77,0,.175,1);  /* cosas que ya están en pantalla y se mueven */
+}
+
+/* ---------- tipografía ---------- */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,summary{text-wrap:balance}
+p,li,.lead{text-wrap:pretty}
+.pm,.precio,.precioinv,footer,.info{font-variant-numeric:tabular-nums}
+::selection{background:var(--champ);color:var(--navy)}
+
+/* ---------- respuesta al tocar y al pasar el mouse ---------- */
+.btn,.navfb,.fbbtn,.wafloat,.snd,.links a,.back,#filtros button,.filtros button{
+  transition:transform 160ms var(--ease-out),background-color 200ms ease,color 200ms ease,border-color 200ms ease,box-shadow 200ms ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn:active,.navfb:active,.fbbtn:active,.wafloat:active,.snd:active,#filtros button:active,.filtros button:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover,.navfb:hover{transform:translateY(-1px)}
+  .btn:hover:active,.navfb:hover:active{transform:scale(.97)}
+  .card,.precio{transition:border-color 250ms ease,transform 300ms var(--ease-out)}
+  .card:hover,.precio:hover{border-color:rgba(230,217,192,.5)}
+}
+
+/* ---------- menú: sombra al bajar ---------- */
+nav{transition:box-shadow 300ms var(--ease-out)}
+nav.bajo{box-shadow:0 12px 32px -20px rgba(0,0,0,.75)}
+
+/* ---------- aparición al hacer scroll ---------- */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity 650ms var(--ease-out),transform 650ms var(--ease-out);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- portada: entrada escalonada de los dispositivos ---------- */
+.js .scene .browser{animation:sube 900ms var(--ease-out) 150ms backwards}
+.js .scene .phone{animation:sube 900ms var(--ease-out) 300ms backwards}
+.js .scene .mini{animation:sube 900ms var(--ease-out) 450ms backwards}
+@keyframes sube{from{opacity:0;transform:translateY(24px)}}
+
+/* ---------- preguntas frecuentes ---------- */
+.faq summary::after{transition:transform 250ms var(--ease-out)}
+.faq details[open]>p{animation:abre 320ms var(--ease-out)}
+@keyframes abre{from{opacity:0;transform:translateY(-6px)}}
+
+/* ---------- pie de página: áreas de toque cómodas ---------- */
+footer a{display:inline-block;padding:12px 4px;margin:-12px -4px}
+
+/* ---------- quien pide menos movimiento, no ve animaciones ---------- */
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .js .scene .browser,.js .scene .phone,.js .scene .mini,.faq details[open]>p{animation:none}
+  .btn:active,.navfb:active,.fbbtn:active,.wafloat:active,.snd:active{transform:none}
+}
