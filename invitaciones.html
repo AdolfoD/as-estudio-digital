@@ -15,254 +15,62 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1a2039">
+<meta name="theme-color" content="#08080a">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: elegante, cálida y sobria, como una papelería fina hecha a mano
-   IDEA: la página se comporta como una invitación de gala: marco fino, monograma, sobre
-   PICTURE: el monograma AS al centro y una escena de dispositivos (teléfono con invitación, navegador, app)
-   COLOUR and TYPE: azul marino de marca en toda la página, champaña como tinta; Cormorant Garamond + Montserrat
-   LAYOUT: portada centrada enmarcada, servicios en tres columnas, proceso, formulario que abre WhatsApp, pie */
-:root{color-scheme:dark;--navy:#1a2039;--navy2:#212a48;--navy3:#2a3456;--champ:#e6d9c0;--champ2:#c9b892;--soft:#a9adc0;--line:rgba(230,217,192,.28)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--navy);color:var(--champ);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,4.4vw,48px)}
-h3{font-size:28px}
-p{margin:0}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
-.lead{color:var(--soft);max-width:60ch}
-.serif{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic}
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(26,32,57,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:22px}
-.brand img{width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
-.links{display:flex;gap:6px;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:14px;padding:10px 12px;border-radius:999px;color:var(--soft)}
-.links a:hover,.links a:focus-visible{color:var(--champ);background:var(--navy3)}
-/* botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;border:1px solid var(--champ);cursor:pointer;transition:background .25s,color .25s}
-.btn.solid{background:var(--champ);color:var(--navy)}
-.btn.solid:hover{background:#f3ead8}
-.btn.ghost{background:transparent;color:var(--champ)}
-.btn.ghost:hover{background:var(--navy3)}
-:focus-visible{outline:2px solid var(--champ);outline-offset:3px}
-/* portada */
-.hero{position:relative;padding:clamp(28px,4vw,56px) max(4vw,12px)}
-.frame{position:relative;max-width:1240px;margin:0 auto;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-10px;padding:clamp(40px,6vw,80px) clamp(18px,4vw,56px);text-align:center;overflow:hidden}
-.ghostS{position:absolute;top:50%;font:400 clamp(260px,40vw,520px)/1 "Cormorant Garamond",serif;color:var(--champ);opacity:.05;transform:translateY(-50%);pointer-events:none;user-select:none}
-.ghostS.l{left:-4%}.ghostS.r{right:-4%}
-.mono{width:clamp(180px,26vw,280px);aspect-ratio:1;margin:0 auto;border-radius:50%;box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px var(--line)}
-.divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:28px auto 18px;color:var(--champ2)}
-.divider::before,.divider::after{content:"";width:min(120px,22vw);height:1px;background:var(--champ2);opacity:.7}
-.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:14px}
-.hero h1 em{font-weight:400}
-.hero .lead{margin:0 auto 30px;font-size:17px}
-.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-/* escena de dispositivos */
-.scene{position:relative;max-width:980px;margin:clamp(48px,7vw,80px) auto 0;height:clamp(300px,42vw,440px)}
-.browser{position:absolute;left:0;top:8%;width:62%;height:84%;background:#f6f1e6;border-radius:14px;box-shadow:0 40px 70px -25px rgba(0,0,0,.6);overflow:hidden;color:var(--navy);text-align:left}
-.bar{height:30px;background:#e8dfcd;display:flex;align-items:center;gap:6px;padding:0 12px}
-.bar i{width:9px;height:9px;border-radius:50%;background:#c9b892}
-.bar span{margin-left:10px;flex:1;height:14px;border-radius:7px;background:#f6f1e6;font-size:10px;line-height:14px;padding-left:8px;color:#8a8170;overflow:hidden;white-space:nowrap}
-.site{padding:6% 7%}
-.site b{display:block;font:600 clamp(18px,2.6vw,30px)/1.1 "Cormorant Garamond",serif;margin-bottom:8px}
-.site .ln{height:8px;border-radius:4px;background:#d9cfbb;margin:7px 0;width:80%}
-.site .ln.s{width:55%}
-.site .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14%}
-.site .row div{aspect-ratio:4/3;border-radius:8px;background:linear-gradient(160deg,#2a3456,#1a2039)}
-.phone{position:absolute;right:4%;top:0;width:clamp(150px,22vw,220px);aspect-ratio:9/19;background:#0e1222;border-radius:30px;padding:9px;box-shadow:0 40px 70px -20px rgba(0,0,0,.7),0 0 0 1px #3a4466}
-.screen{height:100%;border-radius:22px;background:radial-gradient(circle at 50% 0%,#2e3860,#1a2039 70%);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:6px}
-.screen small{font-size:9px;letter-spacing:.2em;color:var(--champ2)}
-.screen .nm{font:italic 500 clamp(20px,2.8vw,28px)/1.05 "Cormorant Garamond",serif}
-.screen .amp{font:400 clamp(26px,3.4vw,36px)/1 "Cormorant Garamond",serif;color:var(--champ2)}
-.screen .dt{font-size:10px;color:var(--soft);margin-top:6px}
-.screen .rs{margin-top:10px;font-size:9px;border:1px solid var(--champ2);border-radius:999px;padding:5px 12px}
-.app{position:absolute;right:30%;bottom:0;width:clamp(150px,20vw,210px);background:var(--navy2);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:left;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
-.app p{font-size:12px;color:var(--soft)}
-.app strong{display:block;font:600 26px/1.1 "Cormorant Garamond",serif;margin:2px 0 8px}
-.meter{height:6px;border-radius:3px;background:var(--navy3);overflow:hidden}
-.meter i{display:block;height:100%;width:78%;background:var(--champ)}
-.sample{font-size:13px;color:var(--soft);margin-top:18px}
-/* servicios */
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:48px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:var(--navy2);border:1px solid var(--line);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:14px}
-.card svg{width:52px;height:52px;color:var(--champ)}
-.card p{color:var(--soft)}
-.card ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
-.card li{display:flex;gap:10px}
-.card li::before{content:"◇";color:var(--champ2);font-size:12px;line-height:24px}
-.card .btn{margin-top:auto;align-self:flex-start}
-/* invitaciones destacada */
-.feature{background:var(--champ);color:var(--navy)}
-.feature .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.feature .lead{color:#4a4f66}
-.events{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
-.events span{border:1px solid var(--navy);border-radius:999px;padding:8px 16px;font-size:14px}
-.feature .btn.solid{background:var(--navy);color:var(--champ);border-color:var(--navy)}
-.feature .btn.solid:hover{background:var(--navy3)}
-.envelope{position:relative;aspect-ratio:4/3;max-width:460px;width:100%;margin:0 auto}
-.env{position:absolute;inset:22% 0 0;background:var(--navy);border-radius:12px;box-shadow:0 30px 60px -20px rgba(26,32,57,.6)}
-.env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 49.6%,var(--navy2) 50%) left/50% 100% no-repeat,linear-gradient(to top left,transparent 49.6%,var(--navy2) 50%) right/50% 100% no-repeat;border-radius:12px}
-.letter{position:absolute;left:10%;right:10%;top:0;bottom:30%;background:#fbf7ef;border-radius:8px;border:1px solid #d9cfbb;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;animation:rise 1.2s ease-out both}
-.letter small{font-size:11px;letter-spacing:.18em;color:#8a8170}
-.letter b{font:italic 500 clamp(24px,3.4vw,34px)/1.1 "Cormorant Garamond",serif}
-.seal{position:absolute;left:50%;top:58%;width:64px;height:64px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#efe3c9,#bba673);display:grid;place-items:center;font:600 24px "Cormorant Garamond",serif;color:var(--navy);box-shadow:0 6px 14px rgba(0,0,0,.35)}
-@keyframes rise{from{transform:translateY(30%)}to{transform:none}}
-/* portafolio */
-.vermas{display:flex;justify-content:center;margin-top:40px}
-.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
-.real{position:absolute;top:22px;left:50%;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;background:var(--champ);color:var(--navy);font:700 12px/1 Montserrat,sans-serif;letter-spacing:.02em;padding:7px 12px 7px 10px;border-radius:999px;box-shadow:0 6px 16px -4px rgba(0,0,0,.6),0 0 0 3px rgba(230,217,192,.25)}
-.real svg{width:13px;height:13px}
-.es-real .device{box-shadow:0 40px 70px -25px rgba(0,0,0,.7),0 0 0 2px var(--champ)}
-.reel{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
-.device{position:relative;width:100%;max-width:280px;aspect-ratio:9/19;background:#0e1222;border-radius:36px;padding:10px;box-shadow:0 40px 70px -25px rgba(0,0,0,.7),0 0 0 1px #3a4466}
-.device video{width:100%;height:100%;object-fit:cover;border-radius:27px;display:block;background:#0e1222}
-.snd{position:absolute;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(26,32,57,.8);color:var(--champ);cursor:pointer;display:grid;place-items:center}
-.snd svg{width:20px;height:20px}
-.reel h3{font-size:26px}
-.reel p{color:var(--soft);font-size:15px;max-width:30ch}
-@media(max-width:900px){.reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(240px,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.reel{scroll-snap-align:center}}
-/* app destacada */
-.appshow{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
-.laptop{position:relative}
-.laptop .scr{background:#0e1222;border-radius:16px 16px 6px 6px;padding:10px;box-shadow:0 0 0 1px #3a4466}
-.laptop video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#0e1222}
-.laptop .base{height:14px;margin:0 -4%;background:linear-gradient(#3a4466,#232b47);border-radius:0 0 14px 14px;box-shadow:0 30px 50px -20px rgba(0,0,0,.7)}
-.laptop .snd{bottom:22px;right:22px}
-.tablet{position:relative;width:min(100%,310px);margin:0 auto;background:#0b0f1d;border-radius:48px;padding:11px;box-shadow:0 0 0 1px #3a4466,0 0 0 4px #1f2640,0 40px 70px -25px rgba(0,0,0,.75)}
-.tablet::before,.tablet::after{content:"";position:absolute;right:-6px;width:4px;border-radius:0 3px 3px 0;background:#2a3456}
-.tablet::before{top:120px;height:70px}.tablet::after{top:200px;height:44px}
-.tablet video{display:block;width:100%;aspect-ratio:540/1170;object-fit:cover;border-radius:38px;background:#0e1222}
-.tablet .snd{bottom:24px;right:24px}
-.tag{display:inline-block;font-size:13px;border:1px solid var(--champ2);color:var(--champ2);border-radius:999px;padding:4px 12px;margin-bottom:14px}
-.appshow h3{font-size:clamp(30px,3.4vw,40px);margin-bottom:12px}
-.appshow p{color:var(--soft)}
-.roles{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:12px}
-.roles li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px;color:var(--soft)}
-.roles b{color:var(--champ);font-weight:600}
-.roles li::before{content:"◇";color:var(--champ2);grid-row:span 2;line-height:24px}
-@media(min-width:901px){.appshow.rev .laptop,.appshow.rev .tablet{order:2}}
-@media(max-width:900px){.appshow{grid-template-columns:minmax(0,1fr)}}
-/* facebook */
-.fbicon{width:22px;height:22px;flex:none}
-.navfb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--champ);color:var(--navy);font:600 14px Montserrat,sans-serif;text-decoration:none}
-.navfb:hover{background:#f3ead8}
-.navfb .fbicon{width:18px;height:18px}
-.fbband{background:linear-gradient(135deg,#1877f2 0%,#1a2039 75%);border-block:1px solid var(--line)}
-.fbband .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center}
-.fbbig{width:clamp(72px,10vw,110px);height:clamp(72px,10vw,110px);border-radius:28px;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -15px rgba(0,0,0,.5)}
-.fbbig svg{width:60%;height:60%;color:#1877f2}
-.fbband h2{color:#fff}
-.fbband p{color:#e4e8f5;margin-top:10px;max-width:56ch}
-.fbbtn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:14px 30px;border-radius:999px;background:#fff;color:#1877f2;font:700 16px Montserrat,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);transition:transform .2s}
-.fbbtn:hover{transform:translateY(-2px)}
-.contact .fbbtn{margin-top:26px}
-@media(max-width:900px){.fbband .wrap{grid-template-columns:minmax(0,1fr);justify-items:start}}
-@media(max-width:600px){.navfb span{display:none}.navfb{padding:8px 12px}}
-/* proceso */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
-.step{padding:28px 24px 8px 0;position:relative}
-.step::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;transform:rotate(45deg);background:var(--navy);border:1px solid var(--champ2)}
-.step h3{font-size:26px;margin:6px 0 10px}
-.step p{color:var(--soft);font-size:15px}
-.step .serif{color:var(--champ2);font-size:20px}
-/* contacto */
-.contact{background:var(--navy2);border-top:1px solid var(--line)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
-.info{display:grid;gap:18px;margin-top:28px}
-.info div{display:flex;gap:14px;align-items:flex-start}
-.info svg{flex:none;width:22px;height:22px;margin-top:2px;color:var(--champ2)}
-form{display:grid;gap:16px;background:var(--navy);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,36px)}
-label{display:grid;gap:6px;font-size:14px;color:var(--soft)}
-input,select,textarea{font:16px Montserrat,sans-serif;color:var(--champ);background:var(--navy2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
-textarea{min-height:110px;resize:vertical}
-select option{background:var(--navy)}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--champ);outline-offset:1px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-#ok{font-size:14px;color:var(--champ2);min-height:20px}
-footer{border-top:1px solid var(--line);padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:14px}
-footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
-@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}.head,.feature .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.links{display:none}.scene{height:360px}.browser{width:92%;height:62%;top:0}.phone{right:0;top:auto;bottom:0;width:150px}.app{display:none}.steps{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.ghostS{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.letter{animation:none}}
-
-
-/* botón flotante de WhatsApp */
-.wafloat{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:#25d366;color:#0b2e17;font:700 15px Montserrat,sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.6),0 0 0 4px rgba(37,211,102,.18)}
-.wafloat svg{width:26px;height:26px}
-.wafloat:hover{filter:brightness(1.05)}
-@media(max-width:600px){.wafloat{padding:0;width:58px;justify-content:center}.wafloat span{display:none}}
-.precioinv{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:22px;padding:12px 22px;border:1px solid var(--line);border-radius:999px;font-size:15px}
-.precioinv b{color:var(--champ)}
-.cat-head{text-align:center;padding-bottom:0}
-.cat-head .lead{margin:16px auto 0}
-.back{display:inline-flex;align-items:center;gap:6px;color:var(--soft);text-decoration:none;font-size:14px;margin-bottom:22px;min-height:44px}
-.back:hover{color:var(--champ)}
-.filtros{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:32px 0 12px}
-.filtros button{min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--champ);font:600 14px Montserrat,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
-.filtros button span{font-weight:500;opacity:.7;font-size:12px}
-.filtros button:hover{background:var(--navy3)}
-.filtros button.on{background:var(--champ);color:var(--navy);border-color:var(--champ)}
-.cuenta{text-align:center;color:var(--soft);font-size:14px;margin-bottom:36px}
-.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 28px}
-.galeria .reel .btn{min-height:44px;padding:10px 20px;font-size:14px;margin-top:2px}
-.vacio{grid-column:1/-1;text-align:center;color:var(--soft);padding:40px 0}
-.cta{background:var(--champ);color:var(--navy);text-align:center}
-.cta .lead{color:#4a4f66;margin:14px auto 26px}
-.cta .btn.solid{background:var(--navy);color:var(--champ);border-color:var(--navy)}
-@media(max-width:1000px){.galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 14px}.galeria .reel h3{font-size:20px}.galeria .reel p{font-size:13px}.galeria .device{border-radius:28px;padding:7px}.galeria .device video{border-radius:22px}.galeria .snd{right:12px;bottom:12px;width:40px;height:40px}.galeria .reel .btn{padding:10px 14px;font-size:13px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="pulido.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<nav>
+<nav aria-label="Principal">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="AS-circular-transparente.png" alt="">AS Estudio Digital</a>
+    <a class="brand" href="index.html"><img src="AS-circular-transparente.png" alt=""><span>AS Estudio <em>Digital</em></span></a>
     <div class="links">
-      <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#invitaciones">Invitaciones</a>
-      <a href="index.html#portafolio">Portafolio</a>
+      <a href="index.html">Inicio</a>
+      <a href="invitaciones.html" aria-current="page">Invitaciones</a>
+      <a href="paginas-web.html">Páginas web</a>
+      <a href="apps.html">Apps</a>
       <a href="index.html#precios">Precios</a>
-      <a href="index.html#proceso">Cómo trabajo</a>
       <a href="index.html#contacto">Contacto</a>
     </div>
-    <a class="navfb fb" href="#"><svg class="fbicon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.1V8H8v3.2h2.5V22H14V11.2h2.6L17 8z"/></svg><span>Facebook</span></a>
+    <div class="navr">
+      <a class="navfb fb" href="#" aria-label="Facebook de AS Estudio Digital"><svg class="fbicon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.1V8H8v3.2h2.5V22H14V11.2h2.6L17 8z"/></svg></a>
+      <a class="navcta" id="navCta" href="index.html#contacto">Cotizar proyecto</a>
+    </div>
   </div>
 </nav>
 
 <main>
 <section class="band cat-head">
   <div class="wrap">
-    <a class="back" href="index.html#portafolio">← Volver al inicio</a>
-    <h2>Plantillas de <span class="serif">invitaciones digitales</span></h2>
-    <p class="lead">Mira cada diseño en movimiento. Todas se personalizan con tus nombres, fotos, fecha, música y colores. Toca el ícono de bocina para escuchar.</p>
-    <div class="precioinv"><span>Desde <b>$300</b> hasta <b>$1,000 MXN</b></span><span>Entrega estimada de <b>1 a 5 días hábiles</b></span></div>
-    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tipo de evento"></div>
-    <p class="cuenta" id="cuenta" role="status"></p>
+    <a class="back" href="index.html" data-in style="--i:0">← Volver al inicio</a>
+    <div class="top">
+      <div>
+        <span class="eyebrow" data-in style="--i:0">Portafolio · Invitaciones</span>
+        <h1 data-in style="--i:1">Plantillas de <span class="serif">invitaciones digitales</span></h1>
+      </div>
+      <p class="lead" data-in style="--i:2">Mira cada diseño en movimiento. Todas se personalizan con tus nombres, fotos, fecha, música y colores. Toca el ícono de bocina para escuchar.</p>
+    </div>
+    <div class="chips" data-in style="--i:3"><span>Desde <b>$300</b> hasta <b>$1,000 MXN</b></span><span>Entrega estimada de <b>1 a 5 días hábiles</b></span><span>Bodas, XV años, bautizos y más</span></div>
   </div>
 </section>
-<section class="band" style="padding-top:0">
+<section class="band">
   <div class="wrap">
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tipo de evento"></div>
+    <p class="cuenta" id="cuenta" role="status"></p>
     <div class="galeria" id="galeria"></div>
   </div>
 </section>
 <section class="band cta">
   <div class="wrap">
+    <span class="eyebrow">¿Empezamos?</span>
     <h2>¿No ves tu evento? <span class="serif">Lo diseño para ti</span></h2>
     <p class="lead">Cumpleaños, graduaciones, baby shower, posadas o cualquier celebración: creo tu invitación desde cero.</p>
-    <a class="btn solid" id="waGeneral" href="#">Cotizar por WhatsApp</a>
+    <a class="btn solid" id="waGeneral" href="#">Cotizar por WhatsApp <span class="arr">→</span></a>
   </div>
 </section>
 </main>
@@ -270,9 +78,11 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
 <a class="wafloat" id="waFloat" href="#contacto" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .8c-.2 1-1 1.9-2.2 1.8C11 15.1 8.9 13 8.6 9.7 8.5 8.5 9.4 7.7 10.4 7.5l.8 2z"/></svg><span>WhatsApp</span></a>
 
 <footer>
-  <span class="serif">AS Estudio Digital</span>
-  Páginas web · Apps · Invitaciones digitales · Apan, Hidalgo<br>
-  WhatsApp 246 187 7400 · <a href="mailto:adolfodesixto17@gmail.com">adolfodesixto17@gmail.com</a> · <a href="https://www.facebook.com/share/1GEriJMW9g/" target="_blank" rel="noopener">Facebook</a> · © <span id="y"></span>
+  <a class="mark" href="index.html" aria-label="Ir al inicio">AS Estudio <span class="serif">Digital</span></a>
+  <div class="row">
+    <span>Páginas web · Apps · Invitaciones digitales · Apan, Hidalgo</span>
+    <span>WhatsApp 246 187 7400 · <a href="mailto:adolfodesixto17@gmail.com">adolfodesixto17@gmail.com</a> · <a href="https://www.facebook.com/share/1GEriJMW9g/" target="_blank" rel="noopener">Facebook</a> · © <span id="y"></span></span>
+  </div>
 </footer>
 
 <script src="invitaciones.js"></script>
@@ -280,6 +90,7 @@ footer .serif{font-size:22px;color:var(--champ);display:block;margin-bottom:6px}
 {
   const WHATSAPP = '522461877400';
   const link = (t) => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
+  { const nc = document.getElementById('navCta'); nc.href = link('Hola, AS Estudio Digital. Me interesa cotizar un proyecto.'); nc.target = '_blank'; nc.rel = 'noopener'; }
   const FACEBOOK = 'https://www.facebook.com/share/1GEriJMW9g/';
   for (const a of document.querySelectorAll('a.fb')) { a.href = FACEBOOK; a.target = '_blank'; a.rel = 'noopener'; }
   const wf = document.getElementById('waFloat');
